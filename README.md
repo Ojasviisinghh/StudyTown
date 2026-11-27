@@ -1,7 +1,7 @@
-🌱 Study Town • Cozy OS Study Space
+#🌱 Study Town • Cozy OS Study Space
 Study Town is an interactive, cozy pixel-art virtual co-working space built around core Operating Systems concepts. Users spawn into a botanical greenhouse as a student Process Control Block (PID 101), customize a pixel-art animal avatar, manage study tasks using real CPU scheduling algorithms, and interact with shared room resources governed by semaphores and memory page tables.
 
-✨ Features
+#✨ Features
 🖥️ Operating Systems Simulations
 Process Lifecycle & Onboarding (init / PID 1): Customize a pixel-art animal avatar (Shiba, Calico Cat, Bunny, Red Panda, or Golden Retriever) with accessories and scarf colors, triggering a simulated fork(), mmu_alloc(), and exec() boot sequence.
 CPU Study Task Scheduler & Gantt Chart: Add study tasks to a live Ready Queue and schedule them using FCFS, SJF (Shortest Job First), Priority, or Round Robin (Q = 25m). Automatically calculates Average Waiting Time, renders a color-coded Gantt execution timeline, and dispatches tasks directly to the Pomodoro CPU Burst timer.
